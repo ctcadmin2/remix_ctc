@@ -3671,12 +3671,12 @@ __metadata:
   linkType: hard
 
 "@types/pdfmake@npm:^0.3.3":
-  version: 0.3.3
-  resolution: "@types/pdfmake@npm:0.3.3"
+  version: 0.3.6
+  resolution: "@types/pdfmake@npm:0.3.6"
   dependencies:
     "@types/node": "npm:*"
     "@types/pdfkit": "npm:*"
-  checksum: 10/3965409dc751f113a1189f1c9fb7a7647e3bf5ea9069776054a392faffde8454b26714a97d0e24ad8a3f6eaeab07db1b56fe6eb1d01fe3304b153744ac0e448d
+  checksum: 10/50fd00eb432aface912a822e8ed16f82d8787727b297d3283974224562877a10ae1155452ee59bd2434a98bfaf1267ad9869ad81f77f4b93bf80cce3237af99c
   languageName: node
   linkType: hard
 
